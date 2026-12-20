@@ -71,8 +71,9 @@
         nav a:hover, nav a.active { color: #c9ed8b; }
         nav a:hover::after, nav a.active::after { width: 100%; }
 
-        .article-hero { width: min(900px, 88%); margin: 0 auto; padding: 76px 0 44px; }
-        .article-hero-image { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 22px; margin-bottom: 32px; display: block; }
+        .article-hero { width: min(1200px, 94%); margin: 0 auto; padding: 76px 0 44px; }
+        .article-hero > :not(.article-hero-image) { width: min(900px, 88vw); margin-left: auto; margin-right: auto; }
+        .article-hero-image { width: 100%; height: auto; object-fit: contain; border-radius: 22px; margin-bottom: 32px; display: block; }
         .eyebrow { color: #123d2d; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 15px; }
         .eyebrow a { text-decoration: none; }
         .eyebrow a:hover { text-decoration: underline; }
